@@ -1,3 +1,0 @@
-# No third-party packages required.
-# All dependencies are from the Python standard library:
-#   re, json, argparse, base64, unicodedata, pathlib, sys, datetime
